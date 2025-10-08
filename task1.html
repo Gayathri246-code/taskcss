@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            background-color: whitesmoke;
+            height: 70px;
+            width: 100%;
+            
+        }
+        ul{
+            list-style: none;
+            list-style-type: none;
+        }
+        ul li{
+            display: inline-block;
+            padding-left: 50px;
+            padding-top: 26px;
+            color: blue;
+            font-size: larger;
+            padding-right: 60px;
+        }
+        .parent2{
+            width: 100%;
+            top: 0;
+        }
+        .child{
+            display: inline-block;
+            width: 28%;
+            margin-top: 0;
+            margin-left: 40px;
+            font-size: larger;
+        }
+        .child1{
+            display: inline-block;
+            width: 50%;
+            margin-left: 100px;
+        }
+        .but1{
+            background-color: blue;
+            color: white;
+            font-size: larger;
+            display: inline-block;
+            padding: 10px;
+            border-color: whitesmoke;
+        }
+        .but2{
+            background-color: white;
+            color: black;
+            font-size: larger;
+            display: inline-block;
+            padding: 10px;
+            margin-left: 40px;
+            border-color: whitesmoke;
+        }
+        .parent3{
+            margin-top: 100px;
+            font-size: 25px;
+        }
+        .parent3 p{
+            text-align: center;
+            margin-top: 10px;
+            color: blueviolet;
+            width: 35%;
+            margin-left: 450px ;
+        }
+        .hed{
+            text-align: center;
+            margin-top: 10px;
+            color: blue;
+            width: 35%;
+            margin-left: 450px ;
+        }
+        .but3{
+            color:black;
+            background-color: darkmagenta;
+            padding: 10px;
+            padding-left: 15px;
+            padding-right: 15px;
+            margin-left: 600px;
+            font-size: larger;
+        }
+        .parent4{
+            margin-top: 100px;
+        }
+        .side{
+            display: inline-block;
+            margin-left: 800px;
+            padding-right: 200px;
+
+        }
+        .sid{
+            margin-left: 800px;
+            width: 18%;
+            display: inline-block;
+        }
+        .move{
+            display: inline-block;
+        }
+        .child6{
+            display: inline-block;
+            width: 50%;
+            margin-left: 100px;
+        }
+        .child7{
+            display: inline-block;
+            width: 28%;
+            margin-top: 0;
+            margin-left: 40px;
+            font-size: larger;
+            margin-top: 100px;
+        }
+        .side8{
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <ul>
+            <li style="font-weight: bolder;" >Landy</li>
+            <li>About</li>
+            <li>Mission</li>
+            <li>Product</li>
+            <li><button style="background-color: blue;color: white;margin-left: 300px;" >Contact</button></li>
+        </ul>
+    </div>
+    <div class="parent2">
+       <div class="child">
+        <h1 style="color: darkblue;" >Landing page template for developers & startups</h1>
+        <p style="color: blue;">Beautifully designed templates using React.js, ant design and styled-components! 
+            Save weeks of time and build your landing page in minutes.</p>
+        <button class="but1" >    Explore    </button>
+        <button class="but2" >Learn more</button>
+       </div>
+        <img class="child1" src="https://landy-web.netlify.app/img/svg/developer.svg" alt="">
+    </div>
+    <div class="parent3">
+        <h1 class="hed">Introduce your product quickly & effectively</h1>
+        <p>Landy comes with multi-lingual support, all of the content is stored in the JSON files,
+             so that you can manage the texts without having any prior knowledge in developing web applications using React.js.</p>
+        <button class="but3" >Get Started</button>
+    </div>
+    <div class="parent4">
+        <img class="child6" src="https://landy-web.netlify.app/img/svg/graphs.svg" alt="">
+        <div class="child">
+            <h1 style="color: blueviolet;font-size: 40px;" >Light, fast & responsive</h1>
+            <p style="color: blue;" >This template is ready to use, so you don't need to change anything at a component level,
+                 unless you want to customize the default styling.</p>
+        </div>
+            <img class="side" src="https://landy-web.netlify.app/img/svg/notes.svg" alt="">
+            <img src="https://landy-web.netlify.app/img/svg/notes.svg" alt="">
+            <div class="move">
+                <div class="sid">
+                <h3>Why Antd?</h3>
+                <p>Ant Design is a React UI library that has a lot of easy-to-use components for building elegant UI.</p>
+            </div>
+            <!-- <div class="sid">
+                <h3>Why styled-components?</h3>
+                <p>Styled Components gives you total control over your components.</p>
+            </div> -->
+    </div>
+     <div class="parent2">
+       <div class="child">
+        <h1 style="color: darkblue;font-size: 45px;" >Ready made sections</h1>
+        <p style="color: blue;font-size: 25px;">Landy comes with a set of ready to use sections to help you easily create a landing page for your own brand, with all the content your startup desires. In order to replace any dummy elements (text, image, etc..) 
+            all you need to do is go to content folder and input your real content.</p>
+       </div>
+        <img class="child1" style="margin-top: 100px;" src="https://landy-web.netlify.app/img/svg/product-launch.svg" alt="">
+    </div>
+    <div class="parent4">
+        <img class="child6" src="https://landy-web.netlify.app/img/svg/waving.svg" alt="">
+        <div class="child">
+            <h1 style="color: blueviolet;font-size: 30ppx;">That's about it!</h1>
+        <p style="color: blue;font-size: 27px;">If you are familiar with React, or SPA frameworks in general, there shouldn't be any confusing parts about this template. if not, 
+            you can always reach out to me and I'll try me best to answer your questions.</p>
+        </div>
+    </div>
+</body>
+</html>
